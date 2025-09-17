@@ -1,0 +1,36 @@
+/* Write your CSS here */
+.home-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.home-img-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-grow: 1;
+  margin-top: 6px;
+}
+
+.mobile-home-img {
+  max-width: 468px;
+  width: 80%;
+}
+
+@media screen and (min-width: 768px) {
+  .mobile-home-img {
+    display: none;
+  }
+}
+
+.desktop-home-img {
+  width: 100%;
+  max-width: 1110px;
+}
+
+@media screen and (min-width: 768px) {
+  .desktop-home-img {
+    display: none;
+  }
+}
